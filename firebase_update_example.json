@@ -1,0 +1,13 @@
+{
+  "latestVersionCode": 5,
+  "latestVersionName": "4.1.0",
+  "forceUpdate": true,
+  "title": "Update Required",
+  "message": "A new version of YouTube Lite is available. Please download the update to continue.",
+  "whatsNew": [
+    "Faster playback and smoother scrolling",
+    "Improved ad-blocking & offline downloads",
+    "Bug fixes and stability improvements"
+  ],
+  "downloadUrl": "https://lite-aryan-297.web.app/YouTubeLite.apk"
+}

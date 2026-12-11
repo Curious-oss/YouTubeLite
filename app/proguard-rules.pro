@@ -1,0 +1,10 @@
+-keep class com.youtubelite.app.** { *; }
+-keep class org.mozilla.** { *; }
+-keepclassmembers class org.mozilla.** { *; }
+-keep class org.schabi.newpipe.** { *; }
+-dontwarn org.mozilla.**
+-dontwarn org.schabi.newpipe.**
+-dontwarn java.beans.**
+-dontwarn org.yaml.snakeyaml.**
+-dontwarn org.jsoup.**
+-dontwarn org.mozilla.javascript.**

@@ -1,0 +1,14 @@
+{
+  "latestVersionCode": 4,
+  "latestVersionName": "4.0.0",
+  "forceUpdate": false,
+  "title": "Update Available",
+  "message": "A new version of YouTube Lite is ready with improvements and fixes.",
+  "whatsNew": [
+    "Ad-free YouTube playback & background play",
+    "Video Enhancer (4K/1080p quality lock, speed, 300% audio boost)",
+    "Download videos in any quality & watch offline with thumbnails",
+    "Picture-in-Picture (PiP) & Google Sign-In support"
+  ],
+  "downloadUrl": "https://lite-aryan-297.web.app/YouTubeLite.apk"
+}

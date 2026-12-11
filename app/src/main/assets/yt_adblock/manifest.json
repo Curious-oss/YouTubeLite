@@ -1,0 +1,36 @@
+{
+  "manifest_version": 2,
+  "name": "YouTube Lite Adblock & Background Play",
+  "version": "1.0.0",
+  "description": "Built-in adblock and background playback for YouTube Lite",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yt-adblock@youtubelite.app"
+    }
+  },
+  "permissions": [
+    "nativeMessaging",
+    "geckoViewAddons",
+    "webRequest",
+    "webRequestBlocking",
+    "*://*.youtube.com/*",
+    "*://*.youtu.be/*",
+    "*://*.doubleclick.net/*",
+    "*://*.googlesyndication.com/*",
+    "*://*.googleadservices.com/*",
+    "*://*.2mdn.net/*",
+    "*://*.googletagmanager.com/*",
+    "*://*.google-analytics.com/*"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

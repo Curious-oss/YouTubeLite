@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Lite — Made by Aryan</title>
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --card: #181818;
+      --border: #2c2c2c;
+      --text: #f1f1f1;
+      --muted: #aaaaaa;
+      --red: #ff0033;
+      --red-hover: #d9002b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #231015 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+      text-align: center;
+      animation: popIn 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.95); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .logo {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 14px;
+      border-radius: 18px;
+      background: #0f0f0f;
+      border: 1px solid #2b2b2b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo svg { width: 46px; height: 46px; }
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+    .badges {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 10px 0 18px;
+    }
+    .badge {
+      background: #242424;
+      border: 1px solid #353535;
+      color: #e4e4e4;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .badge.version {
+      color: #ff6b81;
+      border-color: rgba(255, 0, 51, 0.35);
+      background: rgba(255, 0, 51, 0.1);
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+    .whats-new {
+      text-align: left;
+      background: #202020;
+      border: 1px solid #2e2e2e;
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+    }
+    .whats-new h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+    .whats-new ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .whats-new li {
+      font-size: 13.5px;
+      color: #d6d6d6;
+      display: flex;
+      gap: 8px;
+      line-height: 1.4;
+    }
+    .whats-new li::before {
+      content: "✓";
+      color: var(--red);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #ffffff;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-download {
+      background: var(--red);
+      box-shadow: 0 8px 24px rgba(255, 0, 51, 0.35);
+      margin-bottom: 12px;
+    }
+    .btn-download:hover { background: var(--red-hover); }
+    .btn-insta {
+      background: linear-gradient(90deg, #f58529, #dd2a7b, #8134af);
+    }
+    .footer {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #777777;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="#FF0033" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8z"/>
+        <path fill="#FFFFFF" d="M9.6 15.6V8.4L15.8 12l-6.2 3.6z"/>
+      </svg>
+    </div>
+
+    <h1>YouTube Lite</h1>
+    <div class="badges">
+      <span class="badge">Made by - Aryan</span>
+      <span class="badge version" id="ver-badge">v4.0.0</span>
+    </div>
+
+    <p class="subtitle" id="desc">Ad-free YouTube, Background Play, PiP, Video Enhancer, and Offline Downloads.</p>
+
+    <section class="whats-new">
+      <h2>What's New</h2>
+      <ul id="features-list">
+        <li>Ad-free YouTube playback &amp; background play</li>
+        <li>Video Enhancer (4K/1080p quality lock, speed, 300% audio boost)</li>
+        <li>Download videos in any quality &amp; watch offline with thumbnails</li>
+        <li>Picture-in-Picture (PiP) &amp; Google Sign-In support</li>
+      </ul>
+    </section>
+
+    <a class="btn btn-download" id="dl-btn" href="/YouTubeLite.apk" download>
+      ⬇ Download APK
+    </a>
+
+    <a class="btn btn-insta" href="https://www.instagram.com/aryan_ranjan_297/" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true">
+        <path d="M7.8,2h8.4C19.4,2 22,4.6 22,7.8v8.4a5.8,5.8 0,0 1,-5.8 5.8H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0,0 1,7.8 2m-.2,2A3.6,3.6 0,0 0,4 7.6v8.8C4,18.39 5.61,20 7.6,20h8.8a3.6,3.6 0,0 0,3.6 -3.6V7.6C20,5.61 18.39,4 16.4,4H7.6m9.65,1.5a1.25,1.25 0,0 1,1.25 1.25A1.25,1.25 0,0 1,17.25 8 1.25,1.25 0,0 1,16 6.75a1.25,1.25 0,0 1,1.25 -1.25M12,7a5,5 0,0 1,5 5 5,5 0,0 1,-5 5 5,5 0,0 1,-5 -5 5,5 0,0 1,5 -5m0,2a3,3 0,0 0,-3 3 3,3 0,0 0,3 3 3,3 0,0 0,3 -3 3,3 0,0 0,-3 -3z"/>
+      </svg>
+      @aryan_ranjan_297
+    </a>
+
+    <p class="footer">Android 8.0+ • arm64-v8a</p>
+  </main>
+
+  <script>
+    fetch("/update.json?t=" + Date.now())
+      .then((r) => r.json())
+      .then((data) => {
+        if (data.latestVersionName) {
+          document.getElementById("ver-badge").textContent = "v" + data.latestVersionName;
+        }
+        if (data.message) {
+          document.getElementById("desc").textContent = data.message;
+        }
+        if (data.downloadUrl) {
+          document.getElementById("dl-btn").href = data.downloadUrl;
+        }
+        if (Array.isArray(data.whatsNew) && data.whatsNew.length) {
+          const ul = document.getElementById("features-list");
+          ul.innerHTML = "";
+          data.whatsNew.forEach((item) => {
+            const li = document.createElement("li");
+            li.textContent = item;
+            ul.appendChild(li);
+          });
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
